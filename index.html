@@ -1,1 +1,27 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cybersecurity Lab</title>
+</head>
+<body>
+<h1>Cybersecurity Lab</h1>
+<p>Welcome to my security testing lab.</p>
+
+<h2>XSS Safety Test</h2>
+
+<input id="userInput" placeholder="Enter test text">
+<button onclick="testInput()">Test</button>
+
+<p id="result"></p>
+
+<script>
+function testInput() {
+const input = document.getElementById("userInput").value;
+document.getElementById("result").textContent = input;
+}
+</script>
+</body>
+</html>
